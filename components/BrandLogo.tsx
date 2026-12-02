@@ -7,7 +7,7 @@ type BrandLogoProps = {
 export function BrandLogo({ className = "" }: BrandLogoProps) {
   return (
     <Image
-      src="/brand/pilula-medplanner-white.png"
+      src="/assets/brand/v1-c3bc8846/pilula-reverse.svg"
       alt="PILULA MedPlanner"
       width={605}
       height={200}
