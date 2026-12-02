@@ -4,6 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Checkout PILULA MedPlanner",
   description: "Pago de participación para Hair Transplant Workshop by GeVa.",
+  icons: { icon: "/assets/brand/v1-c3bc8846/favicon.svg" },
   robots: {
     index: false,
     follow: false,
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Checkout PILULA MedPlanner",
     description: "Pago de participación para Hair Transplant Workshop by GeVa.",
+    images: [{ url: "https://pagos.pilula.com.mx/assets/brand/v1-c3bc8846/social.png", width: 1200, height: 630 }],
     type: "website"
   }
 };
